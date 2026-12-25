@@ -1,0 +1,14 @@
+{
+    "geode": "6.1.0",
+    "gd": { "win": "2.2091" },
+    "id": "claude.archipelago",
+    "name": "Archipelago",
+    "version": "v0.1.1",
+    "developer": "Claude",
+    "description": "Archipelago multiworld randomizer for official levels.",
+    "settings": {
+        "server": { "type": "string", "name": "Server (host:port)", "default": "archipelago.gg:38281" },
+        "slot": { "type": "string", "name": "Slot name", "default": "Player1" },
+        "password": { "type": "string", "name": "Password", "default": "" }
+    }
+}
